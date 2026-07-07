@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python package distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# VS Code workspace files
+*.code-workspace
+
+# Local runtime files
+*.log
+*.sqlite3
+
+# Project-specific
+data/live_market_cache.json
